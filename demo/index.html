@@ -1,73 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Code Review Assistant Demo</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Review Assistant Demo</title>
+    <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-  <div class="page-shell">
-    <header class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">Demo Site</span>
-        <h1>Code Review Assistant</h1>
-        <p>Explore a lightweight demo interface for reviewing code snippets, highlighting issues, and capturing improvement suggestions.</p>
-        <div class="cta-group">
-          <button id="demoAction">Analyze sample code</button>
-          <a class="secondary-link" href="#features">See features</a>
-        </div>
-      </div>
-      <aside class="hero-panel">
-        <div class="panel-heading">Sample Code</div>
-        <pre class="code-block" id="codeSnippet">// Example JavaScript function
+    <div class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow">Demo Site</span>
+                <h1>Code Review Assistant</h1>
+                <p>Explore a lightweight demo interface for reviewing code snippets, highlighting issues, and capturing
+                    improvement suggestions.</p>
+                <div class="cta-group">
+                    <button id="demoAction">Analyze sample code</button>
+                    <a class="secondary-link" href="#features">See features</a>
+                </div>
+            </div>
+            <aside class="hero-panel">
+                <div class="panel-heading">Sample Code</div>
+                <pre class="code-block" id="codeSnippet">// Example JavaScript function
 function calculateScore(review) {
   return review.lines.length * review.qualityFactor;
 }</pre>
-      </aside>
-    </header>
+            </aside>
+        </header>
 
-    <main>
-      <section id="features" class="features">
-        <h2>Demo features</h2>
-        <div class="feature-grid">
-          <article>
-            <h3>Instant feedback</h3>
-            <p>Get a mock review summary, suggested improvements, and code quality notes with a single click.</p>
-          </article>
-          <article>
-            <h3>Custom input</h3>
-            <p>Paste your own code snippet and run a review to see how the demo analyzes it.</p>
-          </article>
-          <article>
-            <h3>Clear presentation</h3>
-            <p>Review findings are grouped into summary, strengths, and action items for fast readability.</p>
-          </article>
-        </div>
-      </section>
+        <main>
+            <section id="features" class="features">
+                <h2>Demo features</h2>
+                <div class="feature-grid">
+                    <article>
+                        <h3>Instant feedback</h3>
+                        <p>Get a mock review summary, suggested improvements, and code quality notes with a single
+                            click.</p>
+                    </article>
+                    <article>
+                        <h3>Custom input</h3>
+                        <p>Paste your own code snippet and run a review to see how the demo analyzes it.</p>
+                    </article>
+                    <article>
+                        <h3>Clear presentation</h3>
+                        <p>Review findings are grouped into summary, strengths, and action items for fast readability.
+                        </p>
+                    </article>
+                </div>
+            </section>
 
-      <section class="review-panel">
-        <div class="panel-heading">Review result</div>
-        <div class="review-output" id="reviewOutput">
-          <p>Click "Analyze sample code" to generate a demo review.</p>
-        </div>
-      </section>
+            <section class="try-it">
+                <div class="panel-heading">Try your own code</div>
+                <textarea id="inputCode" placeholder="Paste your code snippet here..." rows="8"></textarea>
+                <div class="button-row">
+                    <button id="runReview">Run review</button>
+                    <button id="resetCode" class="secondary">Reset sample</button>
+                </div>
+            </section>
+            <section class="review-panel spaced-panel">
+                <div class="panel-heading">Review result</div>
+                <div class="review-output" id="reviewOutput">
+                    <p>Click "Analyze sample code" to generate a demo review.</p>
+                </div>
+            </section>
+        </main>
 
-      <section class="try-it">
-        <div class="panel-heading">Try your own code</div>
-        <textarea id="inputCode" placeholder="Paste your code snippet here..." rows="8"></textarea>
-        <div class="button-row">
-          <button id="runReview">Run review</button>
-          <button id="resetCode" class="secondary">Reset sample</button>
-        </div>
-      </section>
-    </main>
+        <footer class="site-footer">
+            <p>Demo created for the Code Review Assistant project</p>
+        </footer>
+    </div>
 
-    <footer class="site-footer">
-      <p>Demo created for the Code Review Assistant project.</p>
-    </footer>
-  </div>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
